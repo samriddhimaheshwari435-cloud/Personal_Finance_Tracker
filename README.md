@@ -135,7 +135,7 @@ The database is initialized by the application and stored in the `data/` directo
 
 ## 👨‍💻 Author
 
-**Pranav Zanwar**
+**Samriddhi Maheshwari**
 
 Aspiring Data Analyst
 

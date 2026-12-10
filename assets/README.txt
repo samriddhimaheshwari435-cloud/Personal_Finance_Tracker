@@ -1,0 +1,1 @@
+Optional static assets (logo, custom fonts) can be placed here.

@@ -9,7 +9,7 @@ The application uses SQLite for local data storage and Plotly for interactive fi
 ### 1. Financial Dashboard
 Get an overview of your income, expenses, balance, liabilities, and financial trends.
 
-<img src="screenshots/dashboard.png" width="900" alt="FinTrack Dashboard">
+<img src="screenshots/Dashboard.png" width="900" alt="FinTrack Dashboard">
 
 ### 2. Transaction History
 Record income, expenses, credit card purchases, payments, borrowings, and loan repayments.
